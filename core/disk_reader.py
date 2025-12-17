@@ -9,7 +9,7 @@ def check_admin():
         return False
 
 def verify_device(device_path):
-    '''check if device exists ans is accessible...'''
+    '''check if device exists and is accessible...'''
     if not os.path.exists(device_path):
         raise FileNotFoundError(f'Device {device_path} not found.')
     if not check_admin():
